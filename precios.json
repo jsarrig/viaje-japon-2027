@@ -197,12 +197,9 @@
     "openjaw": 6610,
     "tokio": 5152,
     "klm": null,
-    "nivel": "typical",
-    "rango": [
-      4250,
-      7400
-    ],
+    "nivel": null,
+    "rango": null,
     "extra_trenes": 330,
-    "actualizado": "2026-12-02T02:06:53Z"
+    "actualizado": "2026-12-02T05:00:18Z"
   }
 ]
