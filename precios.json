@@ -279,5 +279,18 @@
     ],
     "extra_trenes": 330,
     "actualizado": "2026-12-08T05:00:20Z"
+  },
+  {
+    "fecha": "2026-12-09",
+    "openjaw": 5744,
+    "tokio": 4824,
+    "klm": null,
+    "nivel": "typical",
+    "rango": [
+      4250,
+      7400
+    ],
+    "extra_trenes": 330,
+    "actualizado": "2026-12-09T05:00:18Z"
   }
 ]
